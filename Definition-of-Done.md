@@ -1,5 +1,4 @@
 We define done as:
 * new functionalities pass predetermined tests
 * new code has been peer reviewed
-
-Feel free to add more...
+* new code fills all functionality needed for a functional demo
