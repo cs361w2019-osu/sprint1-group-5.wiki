@@ -1,0 +1,1 @@
+We decided to choose a normal laptop screen as our target hardware to design our battleship game around. We will be relying on mouse input for controlling the game and we are targeting users who are comfortable enough with technology to play a mouse-based game. 
