@@ -24,6 +24,7 @@ As a user, I want the battleship game to work according to the basic rules of ba
 * UI working consistently and as expected
 * being able to attack the bot's ships
 * being notified of hits, misses, wins, and losses
+* having the master branch pass the CI tests
 * having addressed any bugs that are found
 
 This user story would be done when any needed fixes have been made and the battleship game works according to the specifications mentioned above.
