@@ -31,6 +31,13 @@ This user story would be done when any needed fixes have been made and the battl
 
 ## User Story 4
 
+As a user, I want the code used for the battleship game to be refactored so that the code is easy to upkeep, works consistently, and can be simply updated in the future. This task would include:
+* determining which parts of the code need refactoring due based on code smells
+* using OO principles for refactoring
+* making sure code follows SOLID design principles
+* refactoring the parts of the code that need it
+
+This task is done when all code marked for refactoring has been refactored and all the code has been looked over to make sure it follows SOLID design principles. 
 
 
 
