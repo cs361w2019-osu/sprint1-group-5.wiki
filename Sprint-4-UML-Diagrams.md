@@ -1,5 +1,6 @@
 Nicholas Kiddle:
 Class Diagram (Before):
 ![](https://github.com/cs361w2019-osu/sprint1-group-5/blob/UML-Diagrams/Class%20Diagram%20Battleship%20(before).png?raw=true)
+
 Class Diagram (After):
 ![](https://github.com/cs361w2019-osu/sprint1-group-5/blob/UML-Diagrams/Class%20Diagram%20Battleship%20(after).png?raw=true)
