@@ -9,7 +9,7 @@ Class Diagram (After):
 Justin Bloom:
 
 State Diagram:
-![](https://github.com/cs361w2019-osu/sprint1-group-5/blob/UML-Diagrams/State%20Diagram.png)
+![](https://github.com/cs361w2019-osu/sprint1-group-5/blob/UML-Diagrams/State%20Diagram.png?raw=true)
 
 Sequence Diagram:
-![](https://github.com/cs361w2019-osu/sprint1-group-5/blob/UML-Diagrams/Sequence%20Diagram.png)
+![](https://github.com/cs361w2019-osu/sprint1-group-5/blob/UML-Diagrams/Sequence%20Diagram.png?raw=true)
